@@ -1,11 +1,9 @@
 import telebot
 from telebot import types
+import os
 
-# --- НАСТРОЙКИ ---
-# Вставьте сюда ваш токен, полученный от @BotFather
-# На Bothost токен можно не вписывать в код, а добавить в переменные окружения
-# (подробнее об этом ниже)
-TOKEN = 'ВАШ_ТОКЕН_ЗДЕСЬ'
+# Бот берет токен из переменной окружения BotHost
+TOKEN = os.environ.get('BOT_TOKEN')
 bot = telebot.TeleBot(TOKEN)
 
 # --- КОМАНДА /start ---
